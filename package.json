@@ -1,20 +1,11 @@
 {
   "name": "micronoise-swap-mcp",
   "version": "1.0.0",
-  "description": "MCP server for token swaps via x402 payments on Base chain",
   "type": "module",
-  "main": "dist/index.js",
+  "description": "MCP server for token swaps via x402 payments on Base chain",
+  "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/index.js"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/server": "^0.5.0",
-    "zod": "^3.22.0"
-  },
-  "devDependencies": {
-    "typescript": "^5.0.0",
-    "@types/node": "^20.0.0"
+    "start": "node index.js"
   },
   "keywords": ["mcp", "swap", "defi", "crypto", "base", "uniswap"],
   "license": "MIT"
